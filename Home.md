@@ -4,7 +4,7 @@ Welcome to the QTGate Wiki. These pages are primarily intended for those who wis
 
 Please refer to the sidebar (on the right) for details on Project Management, Contributing to Code, and Documentation.
 
-If you are looking for more information on using QTGate, please visit our the [QTGate portal](https://qtgate.com)and follow us on [Twitter](https://twitter.com/vpnEmail)!
+If you are looking for more information on using QTGate, please visit our the [QTGate portal](https://qtgate.com) and follow us on [Twitter](https://twitter.com/vpnEmail)!
 
 ようこそQTGate　Wikiへ。このページはQTGateへエラー報告、新たな発想と機能を要請する、QTGateを評価はたはQTGateプロジェクトを貢献するつもり人たちの為に設置しております。
 
