@@ -6,11 +6,15 @@ Please refer to the sidebar (on the right) for details on Project Management, Co
 
 If you are looking for more information on using QTGate, please visit our the [QTGate portal](https://qtgate.com) and follow us on [Twitter](https://twitter.com/vpnEmail)!
 
+***
+
 ようこそQTGate　Wikiへ。このページはQTGateへエラー報告、新たな発想と機能を要請する、QTGateを評価はたはQTGateプロジェクトを貢献するつもり人たちの為に設置しております。
 
 プロジェクト管理、コードへの貢献、およびドキュメントの詳細については、サイドバー（右側）を参照してください。
 
 もっとQTGate知りたいの方は[QTGateウェブサイト](https://www.qtgate.com)または[Twitter](https://twitter.com/vpnEmail)!
+
+***
 
 歡迎來到QTGate匿名網絡。這個頁面是為QTGate用戶提交錯誤報告，評論及對QTGate有這樣那樣的新要求和新想法，有致力於對QTGate代碼貢獻者而開設。
 
