@@ -1,0 +1,1 @@
+![https://qtgate.com/wp-content/uploads/2017/08/QTGate-Systems-Inc-1.png](QTGate)
