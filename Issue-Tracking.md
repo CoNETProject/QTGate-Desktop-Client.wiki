@@ -1,2 +1,1 @@
-# Project Management
 ## Issue Tracking
