@@ -1,4 +1,4 @@
-### Project Management 項目管理
+### Project Management
 * [home](https://github.com/QTGate/QTGate-Desktop-Client/wiki)
-* []()
-### Documentation 文檔
+* [Issue Tracking](https://github.com/QTGate/QTGate-Desktop-Client/wiki/Issue-Tracking)
+### Documentation
