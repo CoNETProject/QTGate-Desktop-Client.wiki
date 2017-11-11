@@ -1,1 +1,2 @@
-![QTGate team](https://s.gravatar.com/avatar/1cd9645cd8f46522d80c4f0db8194a1f?s=80)
+QTGate
+Systems Inc
