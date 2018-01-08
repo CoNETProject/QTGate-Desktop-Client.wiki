@@ -1,7 +1,7 @@
 Q梯是使用email協議讓用戶無IP地址並不受限制，和QTGate匿名網絡建立通訊管道。
 
 **使用Q梯您需要準備好什麼**
-* 一台運行Windows，或者Mac，Linux的電腦
+* 一台運行並**連上互聯網**的Windows，或者Mac，Linux的電腦
 * 斷開VPN等翻牆軟件
 * 您個人可以接收Q梯系統發送的Email郵箱，郵箱將被用來作為您在Q梯匿名網絡中的用戶身份。由於Q梯域名隨時可能被和諧，所以建議使用境外郵箱。
 * 申請一個新臨時郵箱。不同於上面那個用戶身份郵箱，這郵箱Q梯系統和Q梯客戶端保持通訊的關鍵，目前Q梯系統認可6大郵件供應商的郵箱，分別是：[蘋果郵箱](https://www.icloud.com/),[微軟OUTLOOK郵箱](https://www.microsoft.com/zh-tw/outlook-com/mobile/?WT.mc_id=mscom),[雅虎郵箱](https://login.yahoo.com/?.src=ym&.intl=tw&.lang=zh-Hant-TW&.done=https%3A%2F%2Ftw.mail.yahoo.com%2F),[Google郵箱](https://mail.google.com/)(在大陸被牆故不建議使用),[GMX郵箱](https://www.gmx.com/mail/#.1559516-header-nav1-2)和[ZOHO郵箱](https://www.zoho.com/mail/)
