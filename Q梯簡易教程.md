@@ -13,9 +13,12 @@ Q梯是使用email協議讓用戶無IP地址並不受限制，和QTGate匿名網
 * [Q梯MacOS版本下載](https://github.com/QTGate/QTGate-Desktop-Client/releases/download/v1.2.1/qtgate-1.2.1.dmg)
 * [Q梯Linux版本下載](https://github.com/QTGate/QTGate-Desktop-Client/releases/download/v1.2.1/qtgate_1.2.1_amd64.deb)
 
-**設定**
-安裝成功後打開Q梯客戶端。
+**啟動**安裝成功後請打開Q梯客戶端。
 * ![啟動畫面](https://scontent.fyvr1-1.fna.fbcdn.net/v/t31.0-8/26232289_1660876447268144_4142714920320811015_o.jpg?oh=4da77978e89dd313239e0e58b48349e5&oe=5AB46423)
 * ![協議](https://scontent.fyvr1-1.fna.fbcdn.net/v/t31.0-8/26233484_1660876390601483_1084141392236557770_o.jpg?oh=4e9666a51624a9bda85b42b989bf86cc&oe=5AE5D872)
 * ![同意協議繼續](https://scontent.fyvr1-1.fna.fbcdn.net/v/t31.0-8/26233357_1660876393934816_6559733320627963100_o.jpg?oh=587338c99a8bb0a81e9b0bdf3a3dcaed&oe=5AF2532C)
+
+***
+
+**生成RSA**通訊用密鑰
 * ![生成密鑰](https://scontent.fyvr1-1.fna.fbcdn.net/v/t31.0-8/26232911_1660876387268150_507294697924908506_o.jpg?oh=2966b0bccbe49947655fdf79c1cfac5c&oe=5AB3A199)
