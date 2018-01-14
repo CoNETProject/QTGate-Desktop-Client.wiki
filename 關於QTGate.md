@@ -15,3 +15,5 @@ QTGate系統提供無IP的客戶間信息通訊服務，可以傳輸即時信息
 
 ### 匿名文件分享，視頻流直播
 OPN匿名網絡支持QTGate客戶間匿名文件分享，匿名自媒體發佈和視頻流直播。
+
+[Q梯介紹主頁](https://github.com/QTGate/QTGate-Desktop-Client/wiki)
