@@ -24,4 +24,6 @@ If you are looking for more information on using QTGate, please visit our the [Q
 
 [Windows操作系統IE瀏覽器不支持SOCKS5代理](https://github.com/QTGate/QTGate-Desktop-Client/wiki/WIndows%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%B5%B1%E7%94%A8%E6%88%B6%EF%BC%8C%E5%BB%BA%E8%AD%B0%E4%BD%BF%E7%94%A8Chrome%E7%80%8F%E8%A6%BD%E5%99%A8%E6%88%96%E7%81%AB%E7%8B%90%E7%80%8F%E8%A6%BD%E5%99%A8)
 
+[](https://github.com/QTGate/QTGate-Desktop-Client/wiki/QTGate%E5%92%8CSS%E5%92%8CSSR%E7%9A%84%E5%8D%80%E5%88%A5)
+
 有關QTGate進一步的信息請訪問我們的[官方網站](https://www.qtgate.com)和[官方推特](https://twitter.com/vpnEmail)。
