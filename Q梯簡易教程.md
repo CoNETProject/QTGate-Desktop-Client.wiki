@@ -33,4 +33,4 @@ Q梯是使用email協議讓用戶無IP地址並不受限制，和QTGate匿名網
 [IMAP服务器QTGate通讯评分完成后下一步是什么操作](https://github.com/QTGate/QTGate-Desktop-Client/issues/1)
 
 
-[回QT介紹主頁](https://github.com/QTGate/QTGate-Desktop-Client/wiki)
+[Q梯介紹主頁](https://github.com/QTGate/QTGate-Desktop-Client/wiki)
