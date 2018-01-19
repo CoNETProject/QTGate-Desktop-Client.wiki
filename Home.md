@@ -26,4 +26,6 @@ If you are looking for more information on using QTGate, please visit our the [Q
 
 [Q梯和SS，SSR的區別](https://github.com/QTGate/QTGate-Desktop-Client/wiki/QTGate%E5%92%8CSS%E5%92%8CSSR%E7%9A%84%E5%8D%80%E5%88%A5)
 
+[QTGate為何可以保護各位翻牆者安全](https://github.com/QTGate/QTGate-Desktop-Client/wiki/QTGate%E7%82%BA%E4%BD%95%E5%8F%AF%E4%BB%A5%E4%BF%9D%E8%AD%B7%E5%90%84%E4%BD%8D%E7%BF%BB%E7%89%86%E8%80%85%E5%AE%89%E5%85%A8)
+
 有關QTGate進一步的信息請訪問我們的[官方網站](https://www.qtgate.com)和[官方推特](https://twitter.com/vpnEmail)。
