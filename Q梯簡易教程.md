@@ -29,7 +29,7 @@ Q梯是使用email協議讓用戶無IP地址並不受限制，和QTGate匿名網
 
 這一步是關鍵，有很多客戶由於**連結著翻牆軟件**，或者安裝了Q梯的電腦沒有**聯在互聯網**上，造成Q梯客戶端無法正常連結郵件服務器。在這裡的密碼，必須使用郵件供應商的APP應用密碼，關於如何獲得APP應用密碼，請點擊Q梯紅色的【關於APP密碼】可以獲得對應郵箱申請App密碼的幫助。
 
-[QTGate提供的供測試使用iCloud臨時帳戶](https://github.com/QTGate/QTGate-Desktop-Client/wiki/iCloud%E8%87%A8%E6%99%82%E5%B8%B3%E6%88%B6)
+臨時郵箱設置有困難？請使用[QTGate提供的供測試使用iCloud臨時帳戶](https://github.com/QTGate/QTGate-Desktop-Client/wiki/iCloud%E8%87%A8%E6%99%82%E5%B8%B3%E6%88%B6)
 
 ![設置IMAP郵箱](https://scontent.fyvr1-1.fna.fbcdn.net/v/t31.0-8/26233185_1660901567265632_5000307104078069649_o.jpg?oh=8e936782b665addef65b6359dbd5cf05&oe=5AF3CC92)
 **激活帳號和連結Q梯代理服務器**
