@@ -29,5 +29,7 @@ If you are looking for more information on using QTGate, please visit our the [Q
 [QTGate為何可以保護各位翻牆者安全](https://github.com/QTGate/QTGate-Desktop-Client/wiki/QTGate%E7%82%BA%E4%BD%95%E5%8F%AF%E4%BB%A5%E4%BF%9D%E8%AD%B7%E5%90%84%E4%BD%8D%E7%BF%BB%E7%89%86%E8%80%85%E5%AE%89%E5%85%A8)
 
 [Q梯舊金山代理服務區 中國網速調查](https://github.com/QTGate/QTGate-Desktop-Client/wiki/Q%E6%A2%AF%E8%88%8A%E9%87%91%E5%B1%B1%E4%BB%A3%E7%90%86%E6%9C%8D%E5%8B%99%E5%8D%80--%E4%B8%AD%E5%9C%8B%E7%B6%B2%E9%80%9F%E8%AA%BF%E6%9F%A5)
+
 [iCloud臨時帳戶](https://github.com/QTGate/QTGate-Desktop-Client/wiki/iCloud%E8%87%A8%E6%99%82%E5%B8%B3%E6%88%B6)
+
 有關QTGate進一步的信息請訪問我們的[官方網站](https://www.qtgate.com)和[官方推特](https://twitter.com/vpnEmail)。
