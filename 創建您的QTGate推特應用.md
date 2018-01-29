@@ -4,3 +4,4 @@
 第二步
 生成访问令牌access token
 ![accessToken](https://scontent.fyvr1-1.fna.fbcdn.net/v/t31.0-8/27356495_1682973358391786_8811301617027787208_o.jpg?oh=e7360abad9e7b0c958b1c104ab4e123d&oe=5AEDAC6F)
+
