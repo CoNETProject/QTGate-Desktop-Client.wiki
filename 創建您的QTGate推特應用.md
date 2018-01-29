@@ -4,4 +4,6 @@
 第二步
 生成访问令牌access token
 ![accessToken](https://scontent.fyvr1-1.fna.fbcdn.net/v/t31.0-8/27356495_1682973358391786_8811301617027787208_o.jpg?oh=e7360abad9e7b0c958b1c104ab4e123d&oe=5AEDAC6F)
-
+第三步
+填入獲得的推特帳戶信息
+![addAccount](https://scontent.fyvr3-1.fna.fbcdn.net/v/t31.0-8/27164022_1683056908383431_4563982591881548501_o.jpg?oh=e1c716df57fd1e88658a8f441d56456c&oe=5B1BB86B)
