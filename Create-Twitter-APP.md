@@ -3,4 +3,4 @@
 2) Create access token
 ![CreateToken](https://scontent.fyvr3-1.fna.fbcdn.net/v/t1.0-9/27066940_1682973358391786_8811301617027787208_n.jpg?oh=82f597f1284693c36784f7591392b201&oe=5B1CE74C)
 3) Add an Twitter account
-![Add](https://scontent.fyvr3-1.fna.fbcdn.net/v/t31.0-8/27164022_1683056908383431_4563982591881548501_o.jpg?oh=e1c716df57fd1e88658a8f441d56456c&oe=5B1BB86B)
+![Add](https://scontent.fyvr3-1.fna.fbcdn.net/v/t31.0-8/27625022_1683064401716015_3270769811786862296_o.jpg?oh=afeca737990f6bad0129b53b142c2a89&oe=5AE006B4)
