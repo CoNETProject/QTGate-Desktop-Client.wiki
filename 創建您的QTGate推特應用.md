@@ -1,2 +1,2 @@
 點擊創建您的[QTGate推特應用](https://apps.twitter.com/app/new)
-![create](https://scontent.fyvr1-1.fna.fbcdn.net/v/t31.0-8/27173377_1682406918448430_8897800654438749082_o.jpg?oh=3eb6c272e2d3054388339e846ed75d50&oe=5B1DF585)
+![create](https://scontent.fyvr1-1.fna.fbcdn.net/v/t31.0-8/27503705_1682551705100618_1839454589371842830_o.jpg?oh=64459df19554f88a5c7c04d0116ea873&oe=5AE4D1E6)
