@@ -22,6 +22,8 @@ If you are looking for more information on using QTGate, please visit our the [Q
 
 [Q梯教程](https://github.com/QTGate/QTGate-Desktop-Client/wiki/Q%E6%A2%AF%E7%B0%A1%E6%98%93%E6%95%99%E7%A8%8B)
 
+[項目介紹PPT](https://docs.google.com/presentation/d/e/2PACX-1vSlfdufvQbyzM7XhW2HlvyEjfrrnhaGVFHWtY2Gd1R_EgRd-_PX_NRiK8Ue_zUAWtRJ_NVLyCAKdEy0/pub?start=true&loop=false&delayms=5000)
+
 [Windows操作系統IE瀏覽器不支持SOCKS5代理](https://github.com/QTGate/QTGate-Desktop-Client/wiki/WIndows%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%B5%B1%E7%94%A8%E6%88%B6%EF%BC%8C%E5%BB%BA%E8%AD%B0%E4%BD%BF%E7%94%A8Chrome%E7%80%8F%E8%A6%BD%E5%99%A8%E6%88%96%E7%81%AB%E7%8B%90%E7%80%8F%E8%A6%BD%E5%99%A8)
 
 [Q梯和SS，SSR的區別](https://github.com/QTGate/QTGate-Desktop-Client/wiki/QTGate%E5%92%8CSS%E5%92%8CSSR%E7%9A%84%E5%8D%80%E5%88%A5)
