@@ -1,2 +1,1 @@
-QTGate
-Systems Inc
+CoNET Technology Inc.
