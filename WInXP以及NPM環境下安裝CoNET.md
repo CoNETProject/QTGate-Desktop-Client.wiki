@@ -1,9 +1,8 @@
-**Require**: Windows 7 Windows SP1 upgrade & .NET Framework 4.6.
+**Require**: Windows 7 Windows SP1 upgrade
 
-**必要な条件**: Windows７SP1にアップグレード & .NET Framework 4.6.
+**必要な条件**: Windows７SP1にアップグレード
 
-**必要條件**: Windows系統需要升級至SP1版本並安裝.NET Framework 4.6
-
+**必要條件**: Windows系統需要升級至SP1版本並安裝
 **1）Check and finish all windows 7 update, Windows７アップデータを全て完了すること, 請完成所有Windows7的系統升級**
 
 ![update](https://www.conettech.ca/images/windowsUpdate.png)
