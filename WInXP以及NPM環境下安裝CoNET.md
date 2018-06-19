@@ -1,3 +1,5 @@
+必要條件：Windows 7 系統需要升級至SP1版本
+
 1)安裝git管理程序
 
 [http://git-scm.com/download/win](http://git-scm.com/download/win)
@@ -8,7 +10,18 @@
     
 選擇NodeJS版本為最新10.4.1
 
-2）選擇安裝路徑，建立安裝目錄（任意）
+3）使用超級用戶權限打開DOS窗口
+
+4）安裝windows Python 工具
+```
+npm i -g windows-build-tools
+```
+5) 安裝windows 編譯工具
+```
+npm i -g node-gyp
+```
+
+選擇安裝路徑，建立安裝目錄（任意）
 
 3）cd到建立的安裝目錄，通過npm命令安裝CoNET
 ```
