@@ -1,31 +1,25 @@
-Require: Windows 7 Windows SP1 upgrade & .NET Framework 4.6. Visual Studio 
+**Require**: Windows 7 Windows SP1 upgrade & .NET Framework 4.6. Visual Studio 
 
-必要な条件: Windows７SP1にアップグレード & .NET Framework 4.6. Visual Studio
+**必要な条件**: Windows７SP1にアップグレード & .NET Framework 4.6. Visual Studio
 
-必要條件: Windows系統需要升級至SP1版本並安裝.NET Framework 4.6 Visual Studio
+**必要條件**: Windows系統需要升級至SP1版本並安裝.NET Framework 4.6 Visual Studio
 
-1)Install Git, Gitをインストール, 安裝git管理程序
+**1)Install Git, Gitをインストール, 安裝git管理程序**
 
 [http://git-scm.com/download/win](http://git-scm.com/download/win)
 
-2）Install NodeJS > v10, NodeJS > v10をインストール, 安裝NodeJS v10以上版本
+**2）Install NodeJS > v10, NodeJS > v10をインストール, 安裝NodeJS v10以上版本**
 
 [https://nodejs.org/en/](https://nodejs.org/en/)
 
-3）使用超級用戶權限打開DOS窗口
+**3）Open CMD windows with administrator, administratorでコマンドを開く, 以管理員身份打開DOS窗口
 
-4）安裝windows Python 工具
+**4）Install Windows Python tool, Pythonツールをインストール, 安裝Python工具**
 ```
-npm i -g windows-build-tools
-```
-5) 安裝windows 編譯工具
-```
-npm i -g node-gyp
+npm i -g windows-build-tools node-gyp
 ```
 
-選擇安裝路徑，建立安裝目錄（任意）
-
-3）cd到建立的安裝目錄，通過npm命令安裝CoNET
+**5）Make conet direct **
 ```
 npm i conet
 ```
