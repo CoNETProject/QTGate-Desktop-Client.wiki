@@ -1,4 +1,8 @@
-require,必要な条件,必要條件: Windows 7 Windows SP1 upgrade, Windows７SP1にアップグレード, Windows系統需要升級至SP1版本
+Require: Windows 7 Windows SP1 upgrade & .NET Framework 4.6.
+必要な条件: Windows７SP1にアップグレード & .NET Framework 4.6.
+必要條件: Windows系統需要升級至SP1版本並安裝.NET Framework 4.6
+
+1) C++ build:
 
 1)安裝git管理程序
 
