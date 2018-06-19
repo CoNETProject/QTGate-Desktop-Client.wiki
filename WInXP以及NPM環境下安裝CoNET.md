@@ -1,3 +1,6 @@
+1)安裝git管理程序
+[http://git-scm.com/download/win](http://git-scm.com/download/win)
+
 1）[點擊安裝NodeJS](https://nodejs.org/en/)
     選擇NodeJS版本為最新10.4.0
 
