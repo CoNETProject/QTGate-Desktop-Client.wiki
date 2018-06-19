@@ -4,15 +4,13 @@ Require: Windows 7 Windows SP1 upgrade & .NET Framework 4.6. Visual Studio
 
 必要條件: Windows系統需要升級至SP1版本並安裝.NET Framework 4.6 Visual Studio
 
-1)安裝git管理程序
+1)Install Git, Gitをインストール, 安裝git管理程序
 
 [http://git-scm.com/download/win](http://git-scm.com/download/win)
 
-2）安裝NodeJS
+2）Install NodeJS > v10, NodeJS > v10をインストール, 安裝NodeJS v10以上版本
 
 [https://nodejs.org/en/](https://nodejs.org/en/)
-    
-選擇NodeJS版本為最新10.4.1
 
 3）使用超級用戶權限打開DOS窗口
 
