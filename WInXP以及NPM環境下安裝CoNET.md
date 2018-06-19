@@ -1,4 +1,4 @@
-必要條件：Windows 7 系統需要升級至SP1版本
+require,必要な条件,必要條件: Windows 7 Windows SP1 upgrade, Windows７SP1にアップグレード, Windows系統需要升級至SP1版本
 
 1)安裝git管理程序
 
