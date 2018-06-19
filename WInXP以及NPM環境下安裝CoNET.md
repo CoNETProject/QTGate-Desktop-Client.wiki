@@ -1,8 +1,12 @@
 1)安裝git管理程序
+
 [http://git-scm.com/download/win](http://git-scm.com/download/win)
 
-1）[點擊安裝NodeJS](https://nodejs.org/en/)
-    選擇NodeJS版本為最新10.4.0
+2）安裝NodeJS
+
+[https://nodejs.org/en/](https://nodejs.org/en/)
+    
+選擇NodeJS版本為最新10.4.1
 
 2）選擇安裝路徑，建立安裝目錄（任意）
 
@@ -18,7 +22,7 @@ npm i
 
 5）運行CoNET
 ```
-node core/main false true
+node node_module\conet\core\main false true
 ```
 
 6)通過瀏覽器打開本地CoNET管理頁面: http://localhost:3000/
