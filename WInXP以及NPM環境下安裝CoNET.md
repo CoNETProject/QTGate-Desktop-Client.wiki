@@ -1,10 +1,10 @@
-**Require**: Windows 7 Windows SP1 upgrade
+**Require**: Windows XP Windows SP1 upgrade
 
-**必要な条件**: Windows７SP1にアップグレード
+**必要な条件**: Window XP SP1にアップグレード
 
-**必要條件**: Windows系統需要升級至SP1版本並安裝
+**必要條件**: Windows XP系統需要升級至SP1版本並安裝
 
-**1）Check and finish all windows 7 update, Windows７アップデータを全て完了すること, 請完成所有Windows7的系統升級**
+**1）Check and finish all windows XP update, Windows XPアップデータを全て完了すること, 請完成所有WindowsXP的系統升級**
 
 ![update](https://www.conettech.ca/images/windowsUpdate.png)
 
