@@ -27,7 +27,7 @@ npm i -g windows-build-tools node-gyp
 
 [https://github.com/QTGate/QTGate-Desktop-Client](https://github.com/QTGate/QTGate-Desktop-Client)
 
-## NPM install CoNET platform
+## Install CoNET platform from NPM
 ## NPMによるCoNET端末をインストール
 ## 通過NPM來安裝CoNET平台
 
