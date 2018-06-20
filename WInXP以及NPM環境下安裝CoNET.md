@@ -8,46 +8,21 @@
 
 ![update](https://www.conettech.ca/images/windowsUpdate.png)
 
-**2）Install Visual Studio Community, Visual Studio Communityをインストール, 安裝Visual Studio Community**
-
-[https://www.visualstudio.com/free-developer-offers/](https://www.visualstudio.com/free-developer-offers/)
-
-![update](https://www.conettech.ca/images/VS.png)
-
-**3）Install Git, Gitをインストール, 安裝git管理程序**
-
-[http://git-scm.com/download/win](http://git-scm.com/download/win)
-
-![update](https://www.conettech.ca/images/gitInstall.png)
-
-**4）Install NodeJS > v10, NodeJS > v10をインストール, 安裝NodeJS v10以上版本**
+**2）Install NodeJS > v10, NodeJS > v10をインストール, 安裝NodeJS v10以上版本**
 
 [https://nodejs.org/en/](https://nodejs.org/en/)
 
 ![update](https://www.conettech.ca/images/nodeJS.png)
 
-**5）Open CMD windows with administrator, administratorでコマンドを開く, 以管理員身份打開DOS窗口**
+**3）Open CMD windows with administrator, administratorでコマンドを開く, 以管理員身份打開DOS窗口**
 
 ![update](https://www.conettech.ca/images/adCmd.png)
 
-**6）Install Windows Python tool, Pythonツールをインストール, 安裝Python工具**
+**4）Install Windows Python tool, Pythonツールをインストール, 安裝Python工具**
 ```
 npm i -g windows-build-tools node-gyp
 ```
 
-**7）Make conet direct **
-```
-npm i conet
-```
+**5）Install CoNET platform for windows, CoNET端末をインストール, 安裝CoNET平台**
 
-4）初始化
-```
-npm i
-```
-
-5）運行CoNET
-```
-node node_module\conet\core\main false true
-```
-
-6)通過瀏覽器打開本地CoNET管理頁面: http://localhost:3000/
+[https://github.com/QTGate/QTGate-Desktop-Client](https://github.com/QTGate/QTGate-Desktop-Client)
