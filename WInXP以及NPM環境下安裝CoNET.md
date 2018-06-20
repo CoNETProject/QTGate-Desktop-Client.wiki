@@ -35,10 +35,10 @@ Do step 1 to 4, ステップ１から４までをしてください, 請做上�
 
 **5）Install CoNET, CoNET端末をインストール, 安裝CoNET平台**
 ```
-C>/ mkdir conet
-C>/ cd conet
-C>conet/ npm i conet
-C>conet/ node node_module/conet/core/main true false
+C:>/ mkdir conet
+C:>/ cd conet
+C:\conet> npm i conet
+C:\conet> node node_module/conet/core/main true false
 ```
 
 **6）Open local web with browser for start CoNET, ブラザーでローカルサーバーを開く, 通過瀏覽器打開CoNET的管理頁面**
