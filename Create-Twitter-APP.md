@@ -34,6 +34,17 @@ http://www.twitter.com/
 
 ### 3) Change permissions, APP許可を追加, 修改APP許可範圍
 
-![CreateToken](https://www.CoNETTech.ca/images/createTwitterApp2.png)
+**① Click 'Permissions', 'Permissions'をクリック, 點擊'Permissions'**
 
+**② Select 'Read, Write and Access direct messages', 'Read, Write and Access direct messages'を選択, 選擇'Read, Write and Access direct messages'**
+
+**③ Click Update Settings to save, Update Settingsをクリックして設定保存する, 點擊Update Settings保存修改**
+
+![CreateToken](https://www.CoNETTech.ca/images/createTwitterApp3.png)
+
+***
+
+### 4) Copy & Paste APP information to Co for Twitter, APPキーをCo for Twitterに複写と貼付け, 把APP鍵複製和黏貼到Co推特客戶端上，
+
+![CreateToken](https://www.CoNETTech.ca/images/createTwitterApp4.png)
 
