@@ -8,11 +8,13 @@
 
 **③ Any URL, 任意のURL, 任意網站連結，可依照下列填寫**
 
+http://www.twitter.com/
+
 **④ Check, チェック, 勾上**
 
 **⑤ Click to create APP. クリックと作成,　點擊則開始生成**
 
-http://www.twitter.com/
+
 
 ![CreateToken](https://www.CoNETTech.ca/images/createTwitterApp.png)
 
