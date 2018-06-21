@@ -19,7 +19,9 @@ http://www.twitter.com/
 ![CreateToken](https://www.CoNETTech.ca/images/createTwitterApp.png)
 
 
-### 2) Create access token
+***
+
+### 2) Create access token, アクセストークンを作成, 創建通訊令牌
 
 **① Click 'Keys and Access Tokens', 'Keys and Access Tokens'をクリック, 點擊'Keys and Access Tokens'**
 
@@ -27,5 +29,11 @@ http://www.twitter.com/
 
 ![CreateToken](https://www.CoNETTech.ca/images/createTwitterApp1.png)
 
-3) Add an Twitter account
-![Add](https://scontent.fyvr3-1.fna.fbcdn.net/v/t31.0-8/27625022_1683064401716015_3270769811786862296_o.jpg?oh=afeca737990f6bad0129b53b142c2a89&oe=5AE006B4)
+
+***
+
+### 3) Change permissions, APP許可を追加, 修改APP許可範圍
+
+![CreateToken](https://www.CoNETTech.ca/images/createTwitterApp2.png)
+
+
