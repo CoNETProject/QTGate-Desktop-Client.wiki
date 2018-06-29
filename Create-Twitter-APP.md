@@ -48,3 +48,9 @@ http://www.twitter.com/
 
 ![CreateToken](https://www.CoNETTech.ca/images/createTwitterApp4.png)
 
+***
+
+## For your security please delete APP if no longer use Co for Twitter.
+## セキュリティーのためにCo for Twitterが使わなければ、このAPPキーを削除してください。
+## 如果不再使用Co推特的話，為了推特帳戶的隱私和安全，請把生成的APP鍵刪除
+![CreateToken](https://www.CoNETTech.ca/images/deleteApp.png)
