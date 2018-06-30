@@ -1,4 +1,4 @@
-**Require**: Windows XP Windows SP1 upgrade
+**Require**: Windows XP SP1 upgrade
 
 **必要な条件**: Window XP SP1にアップグレード
 
