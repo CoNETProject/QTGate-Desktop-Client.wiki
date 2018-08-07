@@ -141,3 +141,20 @@ Support End to End encrypted Twitter message.
 ## 5. COMPETITIVE LANDSCAPE
 
 ![](https://cdn-images-1.medium.com/max/1600/1*j8xAqMjAETMnJiM6TtL92A.png)
+
+## 6. CoNET MILESTONES
+
+![](https://cdn-images-1.medium.com/max/1600/1*xri4k5AirlGlii78kZTHKw.png)
+
+## 7.CoNET TARGET POPULATION
+
+CoNET strives to strengthen internet freedom and promote human rights by circumventing repressive censorship and surveillance, improving related digital security capabilities, and contributing to the overall health of the internet. Because freedom of speech is most import thing that let world be better. Online censorship hard to find out and block CoNET communication. CoNET provide more safety, secure and privacy for user.
+
+* Have not freedom of Internet
+* Sexual minorities
+* Ethnic minorities
+* Activists
+* Journalists
+* Advocacy groups/NGOs
+* Entrepreneurs
+* Government
