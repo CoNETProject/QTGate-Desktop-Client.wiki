@@ -97,3 +97,47 @@ IDLE command is not available for every IMAP server like Yahoo mail server does 
 
 ## 3. THE CoNET
 ![](https://cdn-images-1.medium.com/max/1200/0*qcR5hT6TRvNBWGA-)
+
+CoNET is a virtual network within Internet that allow nodes keep anonymous use email address find each other (routing with email address rather than IP address). CoNET is hard to be blocked by online censorship. All node doing communication in CoNET using PGP encrypt End to End message. [CoNET](https://github.com/QTGate/CoNET) is open source publish at Github.
+
+CoENT’s licenses is MIT under the OPI approved.
+
+## 4. THE CoNET PLATFORM
+
+![](https://cdn-images-1.medium.com/max/1600/0*s_vmPXawB9MV2x00)
+
+Client may keep their online privacy, security and freedom of internet after connected CoNET. CoNET platform provides a series of APPs allow client easy to use CoNET technology. [CoNET platform](https://github.com/QTGate/QTGate-Desktop-Client) is open source publish at Github.
+
+CoENT platform’s licenses is MIT under the OPI approved.
+
+## 4.1 The CoGate
+
+Advanced efficient high speed private custom gateway service. (Available)
+
+CoGate startup a local proxy server that acts as an intermediary for requests from clients seeking resources from CoGate gateway server after connected CoGate gateway server. CoGate disguise the VPN traffic looks like HTTP protocol, Ability to pass thru online censorship while providing secure and private access to the open internet, anywhere in the world.
+
+IP-Shifting: IPs don’t stay the same, they automatically refresh every 2 hours. No one stays on a website all day. Make it look like users are surfing and further help bypass detection.
+Multi-gateway: Using multiple gateways helps to further obfuscate traffic and decentralized bandwidth.
+Short connect: CoGate’s VPN access action same as access a web server, with short open/closed connections to gateway servers. While Traditional VPN tunnel looks like it’s always maintaining a connection, that makes it easy to detect.
+
+## 4.2 The CoMsg
+
+Decentralized social media.
+
+## 4.3 The CoBox
+
+![](https://cdn-images-1.medium.com/max/1200/0*uKu7MLFo5ln5jwrI)
+
+Secure and privacy file storage. User may storage any kind file to draft message in multi email accounts.
+
+## 4.4 The CoMail
+
+Secure email client support IMAP and SMTP protocol, provide signature and encrypted email.
+
+## 4.5 Co for Twitter:
+
+Support End to End encrypted Twitter message.
+
+## 5. COMPETITIVE LANDSCAPE
+
+![](https://cdn-images-1.medium.com/max/1600/1*j8xAqMjAETMnJiM6TtL92A.png)
