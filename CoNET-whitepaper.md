@@ -25,7 +25,7 @@ CoNET takes a different approach. Use mail address to connect nodes each other r
 
 ## 2.1 Idea
 
-CoNET idea similar as the meek that is a pluggable transport for Tor. Meek is an obfuscation layer for Tor designed to evade Internet censorship. It uses a trick called ​domain fronting to talk to a Tor relay while appearing to talk to another domain. CoNET’s node doing communication while appearing to use email system.
+CoNET idea similar as the [meek](https://trac.torproject.org/projects/tor/wiki/doc/meek) that is a pluggable transport for Tor. Meek is an obfuscation layer for Tor designed to evade Internet censorship. It uses a trick called ​domain fronting to talk to a Tor relay while appearing to talk to another domain. CoNET’s node doing communication while appearing to use email system.
 
 ## 2.2 Real time communication
 
