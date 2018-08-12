@@ -6,6 +6,7 @@ Please refer to the sidebar (on the right) for details on Project Management, Co
 
 If you are looking for more information on using QTGate, please visit our the [QTGate portal](https://qtgate.com) and follow us on [Twitter](https://twitter.com/vpnEmail)!
 
+[White paper](https://github.com/QTGate/QTGate-Desktop-Client/wiki/CoNET-white-paper)
 ***
 
 ようこそQTGate　Wikiへ。このページはQTGateへエラー報告、新たな発想と機能を要請する、QTGateを評価はたはQTGateプロジェクトを貢献するつもり人たちの為に設置しております。
