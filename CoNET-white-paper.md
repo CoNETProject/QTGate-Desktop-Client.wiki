@@ -87,6 +87,9 @@ The laws are largely targeted at spammers and are designed to prevent them from 
 
 CoNET platform is normal email client software like Outlook or others. It use standard IMAP protocol to connect and reading or writing draft message to email server that have not sent.All message is based on OpenPGP standard format. Email provider may not censor message detail. Also the IMAP protocol standard is allow email client may multi connect to a email account.
 
+CoNET server side also as mail client that authorized form client to access their email account. It similar as Outlook or Gmail online mail service that can add mail account to connect other mail service.
+![](https://cdn-images-1.medium.com/max/1600/1*6zhI054HBI2_YKB4Qnj3Qg.png)
+
 ## 2.12 Data bandwidth limit
 
 Some email provide have IMAP use limit. The gmail have bandwidth limits that allow 2500MB download and 500MB upload per day. If user used gmail account that only may use 250MB data transfer per day with CoNET. Because CoNET technology need two way to uploading data. ( client — upload → Gmail — download → CoNET, CoNET — upload → Gmail — download → user. )
