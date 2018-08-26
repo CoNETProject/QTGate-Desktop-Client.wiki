@@ -81,7 +81,7 @@ IMAP protocol were half duplex, meaning that they could not send and receive dat
 
 [Pretty Good Privacy (PGP)](https://en.wikipedia.org/wiki/Pretty_Good_Privacy) is an encryption program that provides cryptographic privacy and authentication for data communication. PGP is used for signing, encrypting, and decrypting texts, emails, files, directories, and whole disk partitions and to increase the security of e-mail communications. PGP and similar software follow the OpenPGP standard ([RFC 4880](https://tools.ietf.org/html/rfc4880)) for encrypting and decrypting data.
 
-## 2.11 End-to-End encryption communication
+## 2.11 End-to-End encrypted communication
 ![](https://cdn-images-1.medium.com/max/1600/1*sZxg-0Tb60GdsXCJHHhh5w.png)
 
 ## 2.12 Legality
