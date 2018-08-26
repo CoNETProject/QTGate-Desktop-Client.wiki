@@ -81,7 +81,10 @@ IMAP protocol were half duplex, meaning that they could not send and receive dat
 
 [Pretty Good Privacy (PGP)](https://en.wikipedia.org/wiki/Pretty_Good_Privacy) is an encryption program that provides cryptographic privacy and authentication for data communication. PGP is used for signing, encrypting, and decrypting texts, emails, files, directories, and whole disk partitions and to increase the security of e-mail communications. PGP and similar software follow the OpenPGP standard ([RFC 4880](https://tools.ietf.org/html/rfc4880)) for encrypting and decrypting data.
 
-## 2.11 Legality
+## 2.11 End-to-End encryption communication
+![](https://cdn-images-1.medium.com/max/1600/1*sZxg-0Tb60GdsXCJHHhh5w.png)
+
+## 2.12 Legality
 
 The laws are largely targeted at spammers and are designed to prevent them from acquiring people’s email addresses without their permission and spamming them with unsolicited emails. CoNET user have warning and risk agreement when they send connect request email to CoNET that include IMAP account name and password.
 
@@ -90,11 +93,11 @@ CoNET platform is normal email client software like Outlook or others. It use st
 CoNET server side also as mail client that authorized form client to access their email account. It similar as Outlook or Gmail online mail service that can add mail account to connect other mail service.
 ![](https://cdn-images-1.medium.com/max/1600/1*6zhI054HBI2_YKB4Qnj3Qg.png)
 
-## 2.12 Data bandwidth limit
+## 2.13 Data bandwidth limit
 
 Some email provide have IMAP use limit. The gmail have bandwidth limits that allow 2500MB download and 500MB upload per day. If user used gmail account that only may use 250MB data transfer per day with CoNET. Because CoNET technology need two way to uploading data. ( client — upload → Gmail — download → CoNET, CoNET — upload → Gmail — download → user. )
 
-## 2.13 IDLE is not available or IDLE have delay
+## 2.14 IDLE is not available or IDLE have delay
 
 IDLE command is not available for every IMAP server like Yahoo mail server does not support it. CoNET can use NOOP command to poll the new message when mail server have not support IDLE. The IDLE response is not always immediate like Gmail it have more 4s delay.
 
