@@ -18,6 +18,6 @@
 アカンウト: qtgate_test16@icloud.com, APPパースワード: mfez-kqco-mrxy-lwmx
 アカンウト: qtgate_test17@icloud.com, APPパースワード: zsyj-yyvq-vekk-sdos
 アカンウト: qtgate_test18@icloud.com, APPパースワード: ygmt-ftoz-twad-yeeb
-郵箱帳號: qtgate_test19@icloud.com, APPパースワード: ajyi-mvqr-cluc-ufxu
-郵箱帳號: qtgate_test20@icloud.com, APPパースワード: dgiq-slit-nift-ywgy
+アカンウト: qtgate_test19@icloud.com, APPパースワード: ajyi-mvqr-cluc-ufxu
+アカンウト: qtgate_test20@icloud.com, APPパースワード: dgiq-slit-nift-ywgy
 ```
