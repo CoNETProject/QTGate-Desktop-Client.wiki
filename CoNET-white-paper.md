@@ -15,13 +15,7 @@ Most of today’s censorship circumvention tools use the same fundamental approa
 
 ## 2. INTRODUCTION
 
-CoNET takes a different approach. Use mail address to connect nodes each other rather than use IP address. CoNET design to build global network of interconnected computer within the internet that use the email protocol suite (SMTP & IMAP) via third party mail server to link devices worldwide. It’s goal is:
-
-* Circumventing online censorship and surveillance
-* Security from danger or threat online
-* Stay anonymous online
-* Bypass restriction and filtering
-* Protect server from DDoS attack
+CoNET project uses email address to connect nodes each other. The basic transfer data unit is encrypted Json in CoNET.
 
 ## 2.1 Idea
 
