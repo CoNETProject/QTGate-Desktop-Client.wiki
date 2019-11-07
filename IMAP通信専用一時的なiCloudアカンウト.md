@@ -21,4 +21,5 @@
 アカンウト: qtgate_test19@icloud.com, APPパースワード: ajyi-mvqr-cluc-ufxu
 アカンウト: qtgate_test20@icloud.com, APPパースワード: dgiq-slit-nift-ywgy
 アカンウト: qtgate_test21@icloud.com, APPパースワード: jflx-eakk-gowq-adwu
+アカンウト: qtgate_test21@icloud.com, APPパースワード: rcbl-tmrw-skkw-wdnj
 ```
