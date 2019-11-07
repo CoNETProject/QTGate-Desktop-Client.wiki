@@ -20,4 +20,5 @@ mail account: qtgate_test18@icloud.com, APP password: ygmt-ftoz-twad-yeeb
 mail account: qtgate_test19@icloud.com, APP password: ajyi-mvqr-cluc-ufxu
 mail account: qtgate_test20@icloud.com, APP password: dgiq-slit-nift-ywgy
 mail account: qtgate_test21@icloud.com, APP password: jflx-eakk-gowq-adwu
+mail account: qtgate_test22@icloud.com, APP password: rcbl-tmrw-skkw-wdnj
 ```
