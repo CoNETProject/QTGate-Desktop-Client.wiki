@@ -22,7 +22,7 @@ This is a new Internet let device connect each other with Email address rather t
 3. DDoS attack
 4. privacy and security
 
-All transfer data is using signature and encrypted and email rather than IP socket.
+All transfer data is using signature and encrypted email rather than IP socket.
 
 ## 2.1 Idea
 
