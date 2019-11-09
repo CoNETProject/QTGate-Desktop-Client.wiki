@@ -15,7 +15,14 @@ Most of today’s censorship circumvention tools use the same fundamental approa
 
 ## 2. INTRODUCTION
 
-CoNET project uses email address to connect nodes each other. The basic transfer data unit is encrypted Json in CoNET.
+This is a new Internet let device connect each other with Email address rather than IP address. It clear many problem in Internet:
+
+1. Anonymous
+2. IP filter, website blocks
+3. DDoS attack
+4. privacy and security
+
+All transfer data is using encrypted email rather than IP socket.
 
 ## 2.1 Idea
 
