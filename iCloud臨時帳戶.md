@@ -1,5 +1,7 @@
 注意到有很多客戶在輸入IMAP帳戶時遇到各類問題。為方便各位能夠簡單註冊和使用，特意對外開放一批iCloud臨時帳戶，供各位簡單連結到CoNET網絡。這些帳戶由於是對外公開用戶名和密碼，對於有安全顧慮的客戶不建議使用。您可以暫時利用該帳戶進行測試，如果正式使用CoNET網絡的各位，強力建議使用自己獨立申請的郵箱帳戶。注意iCloud的APP密碼是需要連【-】在一起的全部字符。
 ```
+
+------------------ iCloud account ---------------------------
 郵箱帳號: qtgate_test1@icloud.com, APP密碼: xfry-skyx-dpox-jyrh
 郵箱帳號: qtgate_test2@icloud.com, APP密碼: cfes-ofqz-khho-dppa
 郵箱帳號: qtgate_test3@icloud.com, APP密碼: wipp-uvkb-cupb-ngnp
@@ -23,4 +25,7 @@
 郵箱帳號: qtgate_test21@icloud.com, APP密碼: jflx-eakk-gowq-adwu
 郵箱帳號: qtgate_test22@icloud.com, APP密碼: rcbl-tmrw-skkw-wdnj
 郵箱帳號: qtgate_test23@icloud.com, APP密碼: nijy-nhgb-brbj-lios
+
+-------------------- Yandex account ---------------------------
+郵箱帳號: conet-test1@yandex.com, APP密碼: vikmmlelytcezwid
 ```
