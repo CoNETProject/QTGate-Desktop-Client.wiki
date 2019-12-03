@@ -30,7 +30,7 @@ mail account: conet_user2@outlook.com, APP password: nwrqwdhrvllitdjw
 mail account: conet_user3@outlook.com, APP password: pasehkfqqxldqhnc
 mail account: conet_user4@outlook.com, APP password: lneujcfwvvfhjcvt
 mail account: conet_user5@outlook.com, APP password: yhfkjaahoatgnyws
-mail account: conet_user6@outlook.com, APP password: zvuiywhmpdccdkuw
+mail account: conet_user6@outlook.com, APP password: rwbmwrojgfegjekl
 mail account: conet_user7@outlook.com, APP password: xvgiewhkxkzshqdm
 mail account: conet_user8@outlook.com, APP password: wsropxxegkytlcid
 ```
