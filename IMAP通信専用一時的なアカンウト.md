@@ -33,4 +33,5 @@
 アカンウト: conet_user5@outlook.com, APPパースワード: yhfkjaahoatgnyws
 アカンウト: conet_user6@outlook.com, APPパースワード: zvuiywhmpdccdkuw
 アカンウト: conet_user7@outlook.com, APPパースワード: xvgiewhkxkzshqdm
+アカンウト: conet_user8@outlook.com, APPパースワード: wsropxxegkytlcid
 ```
