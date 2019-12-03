@@ -1,5 +1,6 @@
 多くのQTGateユーザには、通信専用emailアカンウトを設定する際、困難である事が確認しました。ここでいくつかのiCloudアカンウトを公開して、ユーサーにいち早くQTGateテスト環境を手に入れの為です。これらのアカンウトにはいくつか失効しているのもあり得ます。ユーザ名とパスワードを公開によって、セキュリティーなどの問題は勿論ありますから、正式にQTGateをご利用しようとしたら、ご自分のメールアカンウトをお使って行くことが大事です。これらのアカンウトは＠OPN接続技術のご利用ができません。
 ```
+-------------------------- iCloud アカンウト ---------------------------
 アカンウト: qtgate_test1@icloud.com, APPパースワード: xfry-skyx-dpox-jyrh
 アカンウト: qtgate_test2@icloud.com, APPパースワード: cfes-ofqz-khho-dppa
 アカンウト: qtgate_test3@icloud.com, APPパースワード: wipp-uvkb-cupb-ngnp
@@ -23,4 +24,11 @@
 アカンウト: qtgate_test21@icloud.com, APPパースワード: jflx-eakk-gowq-adwu
 アカンウト: qtgate_test22@icloud.com, APPパースワード: rcbl-tmrw-skkw-wdnj
 アカンウト: qtgate_test23@icloud.com, APPパースワード: nijy-nhgb-brbj-lios
+
+--------------------------- Outlook アカンウト ---------------------------
+アカンウト: conet_user1@outlook.com, APPパースワード: mlemtnscbyuxzahs
+アカンウト: conet_user2@outlook.com, APPパースワード: nwrqwdhrvllitdjw
+アカンウト: conet_user3@outlook.com, APPパースワード: pasehkfqqxldqhnc
+アカンウト: conet_user4@outlook.com, APPパースワード: lneujcfwvvfhjcvt
+アカンウト: conet_user5@outlook.com, APPパースワード: yhfkjaahoatgnyws
 ```
